@@ -20,7 +20,7 @@ patrol_response/
   staffing/                     patrol staffing vs demand
   manpower/
     cleaning/                   match Man_Power July 2024 unit logs to CAD
-    analysis/                   incidents per unit, unit availability
+    analysis/                   incidents per unit, unit availability, manpower_summary (units on duty, workload, diversions, time to arrive)
   regression_discontinuity/     P1 shift starts and P2 peak hours
 ```
 

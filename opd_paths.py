@@ -332,6 +332,7 @@ _OUT_RULES = (
     ("p1_response_time_distribution", f"{_G}/P1 Response Time/Distributions", _T),
     ("daily_call_volume", f"{_G}/Call Volume", _T),
     ("cad_", _G, f"{_T}/CAD Demand and Response Stages"),
+    ("manpower_", f"{_G}/Manpower (Unit Status)", f"{_T}/Manpower (Unit Status)"),
     ("beat_center_to_", f"{_G}/Travel Time and Maps", f"{_T}/Travel Time"),
     ("facility_to_", f"{_G}/Travel Time and Maps", f"{_T}/Travel Time"),
 )
